@@ -1,0 +1,12 @@
+{
+  "name": "my-image-generator",
+  "version": "1.0.0",
+  "description": "A secure AI image generator powered by a serverless function.",
+  "main": "api/generate.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
